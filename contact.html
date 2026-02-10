@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mouna Tahir Arim</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Poppins', sans-serif; }</style>
+</head>
+<body>
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Logo">
+            <div>
+                <h1>Mouna Tahir Arim</h1>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+                <li><a href="portfolio.html">Portfolio / CV</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="section-header">
+                <h2>Me Contacter</h2>
+            </div>
+            <p class="text-center" style="font-size: 1.2rem; color: rgba(255, 255, 255, 0.85); max-width: 600px; margin: 0 auto 3rem;">
+                Vous avez un projet, une collaboration ou simplement une question ? Je serais ravie d'échanger avec vous.
+            </p>
+
+            <div class="contact-wrapper">
+                <!-- Contact Information (Left Column) -->
+                <div>
+                    <h3>Mes Coordonnées</h3>
+                    <div class="contact-info-card">
+                        <div class="contact-method-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong style="color: rgba(255, 255, 255, 0.9);">Email</strong>
+                                <br><a href="mailto:mounatahirtahir@email.com" style="color: rgba(255, 255, 255, 0.7); text-decoration:none;">mounatahirtahir@email.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong style="color: rgba(255, 255, 255, 0.9);">Téléphone</strong>
+                                <br><a href="tel:+23562628033" style="color: rgba(255, 255, 255, 0.7); text-decoration:none;">+235 62 62 80 33</a>
+                            </div>
+                        </div>
+                        <div class="contact-method-item">
+                            <span class="contact-icon">💼</span>
+                            <div>
+                                <strong style="color: rgba(255, 255, 255, 0.9);">LinkedIn</strong>
+                                <br><a href="https://linkedin.com/in/mouna" target="_blank" style="color: rgba(255, 255, 255, 0.7); text-decoration:none;">linkedin.com/in/mouna</a>
+                            </div>
+                        </div>
+                        <div class="contact-method-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong style="color: rgba(255, 255, 255, 0.9);">Localisation</strong>
+                                <br><span style="color: rgba(255, 255, 255, 0.7);">N'Djamena, Tchad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form (Right Column) -->
+                <div>
+                    <h3>Envoyer un Message</h3>
+                    <form action="#" method="POST">
+                        <div>
+                            <label for="nom">Nom complet</label>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                        </div>
+                        
+                        <div>
+                            <label for="email">Adresse Email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div>
+                            <label for="objet">Objet</label>
+                            <input type="text" id="objet" name="objet" placeholder="Sujet de votre message">
+                        </div>
+                        
+                        <div>
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Comment puis-je vous aider ?" required></textarea>
+                        </div>
+                        
+                        <div style="display: flex; justify-content: center; margin-top: 1rem;">
+                            <button type="submit" class="cta-button" style="width: 100%; border: none;">Envoyer le message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mouna Tahir Arim</p>
+    </footer>
+</body>
+</html>

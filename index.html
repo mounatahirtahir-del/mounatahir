@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Mouna Tahir Arim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Embedding Google font for polish if internet available, fallbacks handled in CSS */
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Logo">
+            <div>
+                <h1>Mouna Tahir Arim</h1>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+                <li><a href="portfolio.html">Portfolio / CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="text-center" style="padding: 4rem 1.5rem;">
+            <img src="moi.jpeg" alt="Mouna Tahir Arim" class="hero-image">
+            <article>
+                <div class="intro-text" style="max-width: 900px; margin: 0 auto;">
+                    <div class="section-header">
+                        <h2>Bienvenue sur mon Portfolio</h2>
+                    </div>
+                    <p style="font-size: 1.2rem; color: rgba(255, 255, 255, 0.9); font-style: italic; margin-bottom: 2rem;">
+                        "Chaque ligne de code raconte une histoire. Chaque projet construit une vision."
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: rgba(255, 255, 255, 0.85); margin-bottom: 2.5rem;">
+                        Je suis <strong>Mouna Tahir Arim</strong>, étudiante en <strong>Management des TIC</strong> à ENASTIC. 
+                        J'allie expertise technologique et vision stratégique pour concevoir des solutions numériques qui font la différence.
+                    </p>
+                    <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                        <a href="portfolio.html" class="cta-button">Explorer mes Projets</a>
+                        <a href="contact.html" class="cta-button" style="background-color: transparent; color: #fff; border: 2px solid rgba(255, 255, 255, 0.5); box-shadow: none;">Me Contacter</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Domains of Expertise Section -->
+        <section>
+            <div class="section-header">
+                <h2>Mes Domaines d'Expertise</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon">💻</span>
+                    <h3>Développement Web</h3>
+                    <p>Conception de sites vitrines et d'interfaces intuitives utilisant les dernières technologies Web.</p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon">📊</span>
+                    <h3>Management des TIC</h3>
+                    <p>Pilotage de projets digitaux : de la mise en place d'un <strong>Portail RH</strong> à la gestion de la transformation numérique.</p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon">📈</span>
+                    <h3>Analyse & Stratégie</h3>
+                    <p>Élaboration de <strong>Tableaux de bord (KPI)</strong> et audit de systèmes d'information pour optimiser les performances.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick About Snippet with Images -->
+        <section class="flex-container">
+            <div class="flex-2">
+                <h2>Qui suis-je ?</h2>
+                <p>Passionnée par l'innovation et l'apprentissage continu, mon parcours est diversifié : de la prise de parole en public à la gestion d'équipe en cuisine, jusqu'au développement web.</p>
+                <p>Je m'engage à apporter rigueur et créativité dans chaque projet que j'entreprends.</p>
+                <a href="a-propos.html" style="color: var(--accent-color); font-weight: bold; text-decoration: none;">En savoir plus sur mon parcours →</a>
+            </div>
+            <div class="flex-1 image-showcase">
+                <div class="image-card">
+                    <img src="artoratoire.jpeg" alt="Art Oratoire">
+                    <p>Art Oratoire</p>
+                </div>
+                <div class="image-card">
+                    <img src="cuisine.jpeg" alt="Cuisine">
+                    <p>Cuisine</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mouna Tahir Arim</p>
+    </footer>
+</body>
+</html>
